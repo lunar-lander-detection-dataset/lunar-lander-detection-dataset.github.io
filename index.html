@@ -201,13 +201,19 @@
     <div id="abstract">
         <h2>Abstract</h2>
         <p>
-        This study identifies and evaluates candidate solutions for object and change detection on the lunar surface. With numerous upcoming missions to the Moon, there is increased
-        demand for space situational awareness (SSA) in and around cislunar space, including a capability to detect, localize, and monitor the activity of lunar surface assets like NASA’s Human
-        Landing System (HLS) and Commercial Lunar Payload Service (CLPS) landers. Our analysis is grounded in a design reference mission with spacecraft in a ∼100 km Low Lunar Orbit (LLO)
-        utilizing an optic with ≤2 m effective surface resolution. We assess candidate solutions across multiple datasets, including
-        synthetic imagery generated from our simulation framework, real imagery from the Lunar Reconnaissance Orbiter (LRO), and hybrid mixtures of both. To assess the feasibility of detection 
-        methods on relevant space edge computing, we define a targeted set of metrics: maximizing both precision and recall, while minimizing memory footprint and execution time. We evaluate 
-        nine change-detection algorithms on IM-1 site imagery. Finally, we recommend top candidate solutions for lunar surface object and change detection to consider for future lunar missions.
+        Meter-scale lunar landers occupy only a few pixels in orbital imagery, making them difficult to
+        distinguish from natural terrain and illumination-driven changes. Reliable onboard detection could support
+        timely lunar Space Situational Awareness (SSA) while reducing the need to downlink high-resolution imagery for
+        ground analysis. We survey candidate object- and change-detection methods under a reference mission with a
+        spacecraft in $\sim$100 km low lunar orbit and an imaging system with $\leq$2 m effective surface
+        resolution. We also introduce a public evaluation dataset combining synthetic imagery from our lunar
+        imaging simulator with calibrated and registered pre- and post-landing Lunar Reconnaissance Orbiter (LRO) images
+        of the Intuitive Machines IM-1 landing site.
+        Feasibility of detection methods on
+        relevant space edge computing hardware is assessed, and solutions
+        are scored against a targeted set of metrics: detection accuracy,
+        localization accuracy, memory usage, and execution time.
+        We conclude with proposed next steps toward mission infusion of onboard detection technology.
         </p>
     </div>
 
