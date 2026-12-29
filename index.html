@@ -243,7 +243,7 @@
         const toggleBtn = document.getElementById('theme-toggle');
         const body = document.body;
 
-        if (localStorage.getItem('theme') === 'dark') {
+        if (localStorage.getItem('theme') !== 'light') {
             body.classList.add('dark-mode');
             toggleBtn.innerHTML = 'Light Mode';
         }
